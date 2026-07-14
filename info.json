@@ -1,0 +1,12 @@
+{
+    "name": "se-endgames-ignore-tech-cost-multiplier",
+    "version": "1.1.0",
+    "title": "修改终局无限科技的成本倍率",
+    "author": "stdioha",
+    "factorio_version": "2.1",
+    "dependencies": [
+        "base >= 2.1.0",
+        "space-exploration"
+    ],
+    "description": "用于修改se的终局无限科研科技的成本倍率,科研消耗=min(等级*L,100k)"
+}
